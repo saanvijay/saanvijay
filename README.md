@@ -2,9 +2,11 @@
 
 ### AI Systems Architect | Agentic AI | LLM Inference | Cloud-Native Security
 
-\<p align="left">   \<img src="[https://komarev.com/ghpvc/?username=saanvijay&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=saanvijay\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" /> \</p>
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=saanvijay&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
 
-Software Engineer and Architect with **15+ years of experience** building distributed systems, enterprise platforms, blockchain solutions, and security-focused infrastructure. Currently focused on building secure, scalable, production-ready AI systems.
+Software Architect with **15+ years of experience** building distributed systems, enterprise platforms, blockchain solutions, and security-focused infrastructure. Currently focused on building secure, scalable, production-ready AI systems.
 
 ### 🚀 Core Expertise
 
